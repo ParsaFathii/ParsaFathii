@@ -147,6 +147,22 @@ Areas I'm exploring include:
 
 ---
 
+# 🧪 AI Course Labs — Interactive Series
+
+For the AI course I built a five-part series of interactive labs — each one a bilingual (fa/en) single-page web demo with a Python reference implementation, shared scenario suites and a live demo:
+
+| Lab | Topic | Live Demo |
+|---|---|---|
+| [ai-lab-search](https://github.com/ParsaFathii/ai-lab-search) | Search — BFS to A* | [demo](https://parsafathii.github.io/ai-lab-search/) |
+| [ai-lab-game](https://github.com/ParsaFathii/ai-lab-game) | Adversarial search — Minimax to MCTS | [demo](https://parsafathii.github.io/ai-lab-game/) |
+| [ai-lab-csp](https://github.com/ParsaFathii/ai-lab-csp) | Constraint satisfaction — backtracking to MAC | [demo](https://parsafathii.github.io/ai-lab-csp/) |
+| [ai-lab-logic](https://github.com/ParsaFathii/ai-lab-logic) | Logic — DPLL, resolution, Wumpus World | [demo](https://parsafathii.github.io/ai-lab-logic/) |
+| [ai-lab-mdp](https://github.com/ParsaFathii/ai-lab-mdp) | Markov decision processes — VI / PI / Q | [demo](https://parsafathii.github.io/ai-lab-mdp/) |
+
+Every lab cross-validates its browser core against the Python reference implementation, with CI and Pages deploys on GitHub Actions.
+
+---
+
 # 📚 Currently Learning
 
 ### 💻 Computer Science
